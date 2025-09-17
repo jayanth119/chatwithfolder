@@ -1,4 +1,3 @@
-Perfect 👍 Adding **Mermaid diagrams** makes your README much more visual and professional
 # 📦 MCP Repo Client with Gemini
 
 This project provides a **Multi-Server MCP client** that connects to your repository via a custom MCP server, and then uses **Gemini (via LangChain)** to explore, summarize, and analyze code.
