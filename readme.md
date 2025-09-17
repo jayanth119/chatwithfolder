@@ -117,20 +117,8 @@ chatwithfile/
 
 ## 📊 Software Diagrams (Mermaid)
 
-### 1. System Architecture
 
-```mermaid
-flowchart LR
-    U[User] --> C[client.py]
-    C -->|launches| S[doctools.py MCP Server]
-    S -->|tools: count_files, read_file| R[Repository Files]
-    C -->|calls API| G[Gemini (LangChain)]
-    G -->|responses| C
-```
-
----
-
-### 2. Sequence Flow
+### 1. Sequence Flow
 
 ```mermaid
 sequenceDiagram
@@ -151,7 +139,7 @@ sequenceDiagram
 
 ---
 
-### 3. Component Diagram
+### 2. Component Diagram
 
 ```mermaid
 classDiagram
