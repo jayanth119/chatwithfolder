@@ -79,7 +79,7 @@ async def main():
     print(f"📁 Repository path: {repo_path}")
     
     # Path to MCP server script
-    server_script = "/Users/jayanth/Desktop/chatwithfile/tools/doctools.py"
+    server_script = "/Users/jayanth/Desktop/chatwithfile/servers/doctools.py"
     print(f"🔧 Server script: {server_script}")
     
     if not os.path.exists(server_script):
